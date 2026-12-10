@@ -1,5 +1,7 @@
 # Autonomous ML Agent
 
+> **Prototype.** A portfolio project, not a deployed service. [![CI](https://github.com/Arnobrizwan/Autonomous-ML-Agent/actions/workflows/ci.yml/badge.svg)](https://github.com/Arnobrizwan/Autonomous-ML-Agent/actions/workflows/ci.yml)
+
 An AutoML pipeline for tabular CSV data. An LLM planner proposes modelling strategies under a time budget, Optuna tunes the candidate models, the best ones are ensembled, and SHAP explains the selected model. The result is served through a FastAPI endpoint with a model card.
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
