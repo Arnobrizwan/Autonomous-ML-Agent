@@ -252,7 +252,8 @@ class Config(BaseModel):
 
     def get_model_config(self, model_type: str) -> ModelConfig:
         """Get model-specific configuration."""
-        return getattr(self.models, model_type, ModelConfig())
+        config = getattr(self.models, model_type, None)
+        return config if isinstance(config, ModelConfig) else ModelConfig()
 
     def get_search_space(self, model_type: str) -> Dict[str, Any]:
         """Get search space for model type."""

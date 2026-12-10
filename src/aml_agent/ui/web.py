@@ -919,27 +919,23 @@ def render_model_analysis():
     col1, col2 = st.columns(2)
 
     with col1:
-        st.markdown(
-            """
+        st.markdown("""
         **📊 Performance Metrics:**
         - **Accuracy**: 89.2%
         - **Precision**: 87.5%
         - **Recall**: 91.0%
         - **F1-Score**: 89.2%
         - **Reliability**: 94%
-        """
-        )
+        """)
 
     with col2:
-        st.markdown(
-            """
+        st.markdown("""
         **🔍 Key Insights:**
         - Column 1 is the most important (25%)
         - Top 3 columns account for 58% of decisions
         - AI model generalizes well to new data
         - No overfitting detected
-        """
-        )
+        """)
 
 
 def render_api_section():
@@ -993,8 +989,7 @@ def render_api_section():
     # Example curl commands
     st.markdown("### 💻 Example cURL Commands")
 
-    st.code(
-        f"""
+    st.code(f"""
 # Health check
 curl -X GET {base_url}/health
 
@@ -1005,8 +1000,7 @@ curl -X POST {base_url}/predict \\
 
 # Get model info
 curl -X GET {base_url}/models
-    """
-    )
+    """)
 
 
 def render_enterprise_dashboard():
