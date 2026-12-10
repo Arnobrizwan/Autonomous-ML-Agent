@@ -11,11 +11,11 @@ An AutoML pipeline for tabular CSV data. An LLM planner proposes modelling strat
 
 - **📊 Upload & Go**: Drop your CSV file, specify the target column, and you're done
 - **🤖 Smart Training**: Automatically tests 8+ ML algorithms to find the best one
-- **🎯 Auto-Optimization**: AI finds the perfect settings for your data
+- **🎯 Hyperparameter search**: Optuna tunes each candidate model within the time budget
 - **🏆 Best Model**: Gets the highest accuracy model automatically
 - **📈 Insights**: See why the model makes decisions with feature importance
 - **🌐 Ready API**: Get a working API endpoint for predictions
-- **📱 Web Dashboard**: Beautiful interface to explore everything
+- **📱 Web dashboard**: Browse runs, leaderboards and explanations
 - **🐳 Docker**: Container setup for local runs and deployment
 
 ## 🏗️ Architecture
@@ -312,7 +312,7 @@ Autonomous-ML-Agent/
 
 ## 💼 Use Cases
 
-- **Business Users**: No coding required, just upload and get results
+- **Business users**: Upload a CSV and pick the target column to get a baseline model
 - **Data Scientists**: Quick prototyping and model comparison
 - **Developers**: Ready-to-use API for your applications
 - **Students**: Learn ML concepts hands-on
