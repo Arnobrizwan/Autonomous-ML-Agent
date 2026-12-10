@@ -1,8 +1,6 @@
-# 🤖 Autonomous ML Agent
+# Autonomous ML Agent
 
-**Transform your data into production-ready machine learning models automatically!**
-
-Just upload your CSV file and get a complete ML solution with the best model, explanations, and ready-to-use API - no coding required!
+An AutoML pipeline for tabular CSV data. An LLM planner proposes modelling strategies under a time budget, Optuna tunes the candidate models, the best ones are ensembled, and SHAP explains the selected model. The result is served through a FastAPI endpoint with a model card.
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -18,7 +16,7 @@ Just upload your CSV file and get a complete ML solution with the best model, ex
 - **📈 Insights**: See why the model makes decisions with feature importance
 - **🌐 Ready API**: Get a working API endpoint for predictions
 - **📱 Web Dashboard**: Beautiful interface to explore everything
-- **🔒 Production Ready**: Deploy anywhere with Docker
+- **🐳 Docker**: Container setup for local runs and deployment
 
 ## 🏗️ Architecture
 
