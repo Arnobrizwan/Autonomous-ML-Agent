@@ -2,6 +2,7 @@
 FastAPI service for serving ML models.
 """
 
+import io
 from contextlib import asynccontextmanager
 from pathlib import Path
 from typing import List
@@ -246,7 +247,7 @@ async def predict_file(file: UploadFile = File(...)):
     try:
         # Read uploaded file
         content = await file.read()
-        data = pd.read_csv(pd.io.common.StringIO(content.decode("utf-8")))
+        data = pd.read_csv(io.StringIO(content.decode("utf-8")))
 
         # Make predictions
         pred_result = loaded_pipeline.predict(data)
